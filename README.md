@@ -14,8 +14,8 @@ A blog application built with Laravel 12, Filament v5, and Tailwind CSS v4. Feat
 ## Installation
 
 ```bash
-git clone https://github.com/zstio-pt/blog-2
-cd blog-2
+git clone https://github.com/NokielCB/Laravel-Blog
+cd Laravel-Blog
 composer install
 npm install
 cp .env.example .env
